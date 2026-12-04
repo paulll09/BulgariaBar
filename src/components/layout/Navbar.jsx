@@ -34,7 +34,7 @@ export default function Navbar() {
                     {/* Logo + brand */}
                     <Link to="/" className="flex items-center gap-2.5 group">
                         <img
-                            src="/images/logo.png"
+                            src="/images/logo-navidad.svg"
                             alt="Bar Bulgaria"
                             className="h-8 w-auto object-contain group-hover:scale-105 transition-all duration-300"
                             style={{ filter: transparent ? 'none' : 'brightness(0) saturate(100%)' }}

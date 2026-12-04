@@ -24,7 +24,7 @@ export default function Loader() {
         >
             <div className="flex flex-col items-center">
                 <img
-                    src="/images/logo.png"
+                    src="/images/logo-navidad.svg"
                     alt="Bulgaria"
                     className="w-24 h-24 object-contain animate-loader-bounce"
                     draggable="false"

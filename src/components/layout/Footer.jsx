@@ -73,7 +73,7 @@ export default function Footer() {
                     <FadeItem visible={visible} delay={80}>
                         <div className="flex flex-col items-center sm:items-start text-center sm:text-left">
                             <div className="flex items-center gap-3 mb-4">
-                                <img src="/images/logo.png" alt="Bulgaria" width="40" height="40" className="w-10 h-10 object-contain" />
+                                <img src="/images/logo-navidad.svg" alt="Bulgaria" width="40" height="40" className="w-10 h-10 object-contain" />
                                 <div>
                                     <p className="font-display font-semibold text-2xl uppercase leading-none" style={{ color: 'rgba(255,255,255,0.92)' }}>Bulgaria</p>
                                     <p className="text-[10px] uppercase tracking-[0.3em] mt-0.5" style={{ color: 'rgba(255,255,255,0.35)' }}>Bar &amp; Cocina</p>

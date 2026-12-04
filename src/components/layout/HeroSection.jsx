@@ -58,7 +58,7 @@ export default function HeroSection() {
             {/* Contenido */}
             <div className="relative flex flex-col items-center text-center px-6 gap-3" style={{ zIndex: 3 }}>
                 <img
-                    src="/images/logo.png"
+                    src="/images/logo-navidad.svg"
                     alt="Bar Bulgaria"
                     width="96"
                     height="96"

@@ -51,7 +51,7 @@ export default function ClosedOverlay({ schedule }) {
             >
                 {/* Logo */}
                 <img
-                    src="/images/logo.png"
+                    src="/images/logo-navidad.svg"
                     alt="Bar Bulgaria"
                     className="w-20 h-20 object-contain"
                     draggable="false"
